@@ -71,6 +71,7 @@ rust_library {
         "//tools/netsim",
         "//tools/security/remote_provisioning/hwtrust",
         "//trusty/user/desktop/app/finger_guard",
+        "//project-switchboard",
         "//vendor:__subpackages__",
     ],
 }
