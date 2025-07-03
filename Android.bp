@@ -66,6 +66,7 @@ rust_library {
         "//system/software_defined_vehicle/core_services/vsidl/middleware/rpc/transport/grpc",
         "//tools/netsim",
         "//tools/security/remote_provisioning/hwtrust",
+        "//project-switchboard",
         "//vendor:__subpackages__",
     ],
 }
